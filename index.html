@@ -54,7 +54,7 @@ footer{text-align:center;padding:10px 20px 40px;color:#a86a80;font-size:14px}
     <div class="eyebrow">23 de noviembre de 2026 · Nuestro primer mes</div>
     <div class="heart">♡</div>
     <h1>Para Majito</h1>
-    <p class="subtitle">Un pequeño rincón de internet para celebrar algo muy bonito: nuestro primer mes juntos.</p>
+    <p class="subtitle"> Desde el dia que te conocí, supe que serías la persona más importante en mi vida.</p>
     <a class="pill" href="#nuestra-historia">Entra a nuestra historia ↓</a>
   </div>
 </header>
@@ -65,7 +65,7 @@ footer{text-align:center;padding:10px 20px 40px;color:#a86a80;font-size:14px}
     <div class="counter">
       <div><strong id="days">—</strong><span>días juntos</span></div>
     </div>
-    <p class="date-line">Desde el 23 de noviembre de 2026</p>
+    <p class="date-line">Desde el 9 de septiembre de 2026</p>
   </section>
 
   <section>
@@ -122,10 +122,10 @@ Feliz primer mes. Que este sea el primero de muchos meses a tu lado. ♡</div>
 </main>
 <footer>Hecho con cariño para Majito · 23.11.2026 ♡</footer>
 <script>
-const start = new Date(2026, 10, 23);
+const start = new Date(2026, 8, 9);
 const today = new Date();
 today.setHours(0,0,0,0);
-const days = Math.max(0, Math.floor((today - start) / 86400000)) + 1;
+const days = Math.max(0, Math.floor((today - start) / 86400000));
 document.getElementById("days").textContent = days;
 document.getElementById("reveal").addEventListener("click", () => {
   const message = document.getElementById("message");
